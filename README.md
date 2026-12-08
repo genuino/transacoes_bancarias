@@ -7,5 +7,9 @@ Após baixar o projeto gere sua chave de API do Google GenAI (Gemini API), o cam
 
 Executar no linux:
   1) export SPRING_AI_GOOGLE_GENAI_API_KEY=sua-chave;
-  2) No terminal vá ao DIRETORIO_APLICACAO e execute o comando: mvn spring-boot:run;
-  3) Execute o comando  
+  2) No terminal vá ao CAMINHO_DIRETORIO_APLICACAO e execute o comando: mvn spring-boot:run;
+  3) Em outro terminal execute o comando: curl -X POST http://localhost:8080/transactions/ai \
+                            -F "file=@CAMINHO_DIRETORIO_APLICACAO/src/main/resources/audios/AUDIO_DEPOSITO11682054892695888586.mp3;type=audio/mpeg" \
+                            -o resposta.mp3
+  4) Para ouvir o áudio resposta use o comando: ffplay -nodisp -autoexit resposta.mp3
+  Nota: Caso o programa ffplay não estiver instalado use o comando: sudo apt install ffmpeg. Sempre inicie com o áudio AUDIO_DEPOSITO11682054892695888586.mp3. Caso queira criar mais áudiios pelo aplicativo acesse o JUnit AudioTextoGenai no pacote br.com.dio.desafio.transacoes.
