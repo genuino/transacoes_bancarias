@@ -10,8 +10,8 @@ Após baixar o projeto gere sua chave de API do Google GenAI (Gemini API), o cam
  5) Caso contrário, clique em Create API key, selecione um projeto do Google Cloud (ou crie um novo na hora) e confirme.   
 
 Executar no linux:
-  1) export SPRING_AI_GOOGLE_GENAI_API_KEY=sua-chave;
-  2) No terminal vá ao CAMINHO_DIRETORIO_APLICACAO e execute o comando: mvn spring-boot:run;
+  1) No terminal execute o comando export SPRING_AI_GOOGLE_GENAI_API_KEY=sua-chave;
+  2) Depois vá ao CAMINHO_DIRETORIO_APLICACAO e execute o comando: mvn spring-boot:run;
   3) Em outro terminal execute o comando: curl -X POST http://localhost:8080/transactions/ai \
                             -F "file=@CAMINHO_DIRETORIO_APLICACAO/src/main/resources/audios/AUDIO_DEPOSITO11682054892695888586.mp3;type=audio/mpeg" \
                             -o resposta.mp3
@@ -26,4 +26,4 @@ Executar no windows:
                             -o resposta.mp3
   4) Para ouvir o áudio resposta use o comando: start resposta.mp3.
 
-Nota: Sempre inicie com o áudio AUDIO_DEPOSITO11682054892695888586.mp3. Caso queira criar mais áudiios pelo aplicativo execute via JUnit a classe AudioTextoGenai no pacote br.com.dio.desafio.transacoes.
+Nota: Sempre inicie com o áudio AUDIO_DEPOSITO11682054892695888586.mp3. Caso queira criar mais áudiios pelo aplicativo execute via JUnit a classe AudioTextoGenai no pacote br.com.dio.desafio.transacoes. Os áudios estão todos no CAMINHO_DIRETORIO_APLICACAO/src/main/resources/audios/. 
