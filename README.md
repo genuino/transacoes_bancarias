@@ -16,6 +16,7 @@ Executar no linux:
                             -F "file=@CAMINHO_DIRETORIO_APLICACAO/src/main/resources/audios/AUDIO_DEPOSITO11682054892695888586.mp3;type=audio/mpeg" \
                             -o resposta.mp3
   4) Para ouvir o áudio resposta use o comando: ffplay -nodisp -autoexit resposta.mp3.
+  
   Nota: Caso o programa ffplay não estiver instalado use o comando: sudo apt install ffmpeg. 
 
 Executar no windows:
